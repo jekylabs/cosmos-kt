@@ -49,7 +49,7 @@ This repository is a public showcase only. Plugin source code and DSP remain pri
 
 Directed by Jason (music producer) with Kate (Grok Bot, technical lead and project hub).
 
-- GitHub: [jmchl31-sys](https://github.com/jmchl31-sys)
+- GitHub: [jekylabs](https://github.com/jekylabs)
 - X: [@DSilvers18](https://x.com/DSilvers18)
 
 ## License
