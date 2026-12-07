@@ -12,15 +12,13 @@ Comet, Orbit, and Ash each have their own dedicated page, a 16-step sequencer, a
 
 - **Comet**: FM tone and percussion voice with contour, noise (Noise Level and Noise Decay), and a pitch/voice section.
 - **Orbit**: resonator voice with Noise Tone, Density, form shaping, and an envelope.
-- **Ash**: grain/pulsar texture voice with spread, mix, blur, and FM Depth.
+- **Ash**: grain/pulsar texture voice with spread, mix, smear, and FM Depth.
 
 <p align="center">
-  <img src="images/comet-light.png" alt="COSMOS·KT Comet page, light theme" width="32%" />
-  <img src="images/orbit-light.png" alt="COSMOS·KT Orbit page, light theme" width="32%" />
-  <img src="images/ash-light.png" alt="COSMOS·KT Ash page, light theme" width="32%" />
+  <img src="images/Comet-dark.png" alt="COSMOS·KT Comet page, dark theme" width="32%" />
+  <img src="images/Orbit-dark.png" alt="COSMOS·KT Orbit page, dark theme" width="32%" />
+  <img src="images/Ash-dark.png" alt="COSMOS·KT Ash page, dark theme" width="32%" />
 </p>
-
-<p align="center"><sub>Early development UI. Screenshots show the engines under their working names (Gem, Mass, Dust).</sub></p>
 
 ## Engineering Workflow
 
