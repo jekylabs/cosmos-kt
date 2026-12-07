@@ -4,7 +4,7 @@ A three-engine percussion and tone synthesizer written in Cmajor with a native J
 
 COSMOS·KT is developed through a structured, spec-driven workflow with Grok Bot (Kate) serving as technical lead and the central hub of the project.
 
-![COSMOS·KT Comet page, dark theme](images/comet-dark.png)
+
 
 ## The Engines
 
@@ -46,6 +46,8 @@ This repository is a public showcase only. Plugin source code and DSP remain pri
 - A standalone plugin is planned once all three engines pass sign-off.
 
 ## Project & Links
+
+COSMOS·KT is a JEKY Labs project (JEKY Labs is @DSilvers18 on X)
 
 Directed by Jason (music producer) with Kate (Grok Bot, technical lead and project hub).
 
