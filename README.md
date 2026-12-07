@@ -47,7 +47,7 @@ This repository is a public showcase only. Plugin source code and DSP remain pri
 
 ## Project & Links
 
-COSMOS·KT is a JEKY Labs project (JEKY Labs is @DSilvers18 on X)
+COSMOS·KT is a JEKY Labs project (JEKY Labs is @DSilvers18 on X).
 
 Directed by Jason (music producer) with Kate (Grok Bot, technical lead and project hub).
 
