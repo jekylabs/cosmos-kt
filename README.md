@@ -35,13 +35,18 @@ Early sound design and workflow were inspired by Fors Opal. COSMOS·KT is still 
 
 This repository is a public showcase only. Plugin source code and DSP remain private.
 
-## Current Status (December 2026)
+## Current Status (December 10, 2026)
 
 - ~9,100 lines of original code (4,200 lines of Cmajor DSP, 4,900 lines of custom UI), ~1,500 lines of Python analysis tooling, and 80+ technical briefs.
-- Native VST3 build compiled and running.
+- Native VST3 build compiled and running, currently at v3.9.28.
 - Ash verified on the compiled VST3 (December 4, 2026), well within the 1 dB target.
-- Comet verification is next, followed by Orbit.
+- Comet verification is in progress, followed by Orbit.
 - A standalone plugin is planned once all three engines pass sign-off.
+
+## Changelog
+
+- **v3.9.28** (December 10, 2026): Comet's Contour Attack now follows Opal's rational attack curve, read about 3.4 samples late. The same curve feeds both the FM index and the feedback.
+- **v3.9.27**: Comet feedback now follows the contour squared.
 
 ## Project & Links
 
